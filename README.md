@@ -98,8 +98,8 @@
         <td align="center"><h2>61</h2></td>
         <td align="center"><h2>46</h2></td>
         <td align="center"><h2>8</h2></td>
-        <td align="center"><h2>90</h2></td>
-        <td align="center"><h2>15</h2></td>
+        <td align="center"><h2>92</h2></td>
+        <td align="center"><h2>18</h2></td>
       </tr>
     </tbody>
   </table>
