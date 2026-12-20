@@ -94,12 +94,12 @@
         <td align="center"><b>Total Open</b></td>
       </tr>
       <tr>
-        <td align="center"><h2>117</h2></td>
-        <td align="center"><h2>63</h2></td>
+        <td align="center"><h2>119</h2></td>
+        <td align="center"><h2>65</h2></td>
         <td align="center"><h2>46</h2></td>
         <td align="center"><h2>8</h2></td>
         <td align="center"><h2>92</h2></td>
-        <td align="center"><h2>14</h2></td>
+        <td align="center"><h2>12</h2></td>
       </tr>
     </tbody>
   </table>
